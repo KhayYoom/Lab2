@@ -1,0 +1,15 @@
+name: "hello world"
+description: "A simple workflow that prints 'Hello, World!'"
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+jobs:
+  hello_world:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Hello, World!
+        run: echo "Hello, World!"
+      - name: Display Secret
+        run: echo "The secret is ${{ secrets.MY_SECRET }}"
